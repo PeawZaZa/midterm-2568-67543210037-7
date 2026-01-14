@@ -1,8 +1,8 @@
 # Student Management System - Layered Architecture
 
 ## 📋 Project Information
-- **Student Name:** [ชื่อ-นามสกุล ของคุณ]
-- **Student ID:** [รหัสนักศึกษา ของคุณ]
+- **Student Name:** [ปวริศ คูณศรี]
+- **Student ID:** [67543210037-7]
 - **Course:** ENGSE207 Software Architecture
 
 ## 🏗️ Architecture Style
