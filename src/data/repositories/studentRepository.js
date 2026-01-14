@@ -1,3 +1,4 @@
+// src/data/repositories/studentRepository.js
 const db = require('../database/connection');
 
 class StudentRepository {
