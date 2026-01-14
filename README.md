@@ -1,8 +1,8 @@
 # Student Management System - Layered Architecture
 
 ## 📋 Project Information
-- **Student Name:** [ปวริศ คูณศรี]
-- **Student ID:** [67543210037-7]
+- **Student Name:** ปวริศ คูณศรี
+- **Student ID:** 67543210037-7
 - **Course:** ENGSE207 Software Architecture
 
 ## 🏗️ Architecture Style
@@ -33,6 +33,8 @@ midterm-individual/
 ├── server.js                  # Entry Point
 ├── package.json               # Dependencies
 └── README.md                  # Project Documentation
+└── ARCHITECTURE.md                  # Architecture Designs
+```
 
 ## 🎯 Refactoring Summary
 
@@ -68,11 +70,11 @@ npm start
 # 4. Access Application
 # Frontend: http://localhost:3000
 # API: http://localhost:3000/api/students
+```
 
 ## 📝 API Endpoints
 
 ### Students API
-
 | Method | Endpoint | Description |
 |--------|----------|-------------|
 | `GET` | `/api/students` | ดึงข้อมูลนักศึกษาทั้งหมด (รองรับ query params: `major`, `status`) |
@@ -80,5 +82,7 @@ npm start
 | `POST` | `/api/students` | เพิ่มข้อมูลนักศึกษาใหม่ (Body: `student_code`, `first_name`, `last_name`, `email`, `major`) |
 | `PUT` | `/api/students/:id` | อัปเดตข้อมูลนักศึกษาทั้งหมด (แก้ไขชื่อ, คณะ, อีเมล) |
 | `PATCH` | `/api/students/:id/gpa` | อัปเดตเฉพาะเกรดเฉลี่ย (Body: `gpa`) |
+| `PATCH` | `/api/students/:id/status` | อัปเดตเฉพาะสถานะ (Body: `status`) |
+| `DELETE` | `/api/students/:id` | ลบข้อมูลนักศึกษา (เฉพาะสถานะที่ไม่ใช่ active) || `PATCH` | `/api/students/:id/gpa` | อัปเดตเฉพาะเกรดเฉลี่ย (Body: `gpa`) |
 | `PATCH` | `/api/students/:id/status` | อัปเดตเฉพาะสถานะ (Body: `status`) |
 | `DELETE` | `/api/students/:id` | ลบข้อมูลนักศึกษา (เฉพาะสถานะที่ไม่ใช่ active) |
